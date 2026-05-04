@@ -1,0 +1,144 @@
+body {
+    font-family: 'Segoe UI', Arial, sans-serif;
+    color: #444;
+    line-height: 1.7;
+    background: linear-gradient(135deg, #f5f7fa 0%, #c3cfe2 100%);
+    background-attachment: fixed;
+    min-height: 100vh;
+}
+
+.page-header {
+    border-bottom: 3px solid #63a4cc;
+    padding-bottom: 20px;
+    margin-bottom: 40px;
+}
+
+.page-header h2 {
+    color: #63a4cc;
+    font-weight: 800;
+}
+
+.btn-outline-secondary:hover {
+    background-color: #63a4cc;
+    color: white;
+    transform: scale(1.05);
+    transition: all 0.3s ease;}
+
+
+.project-item {
+    background: rgba(255, 255, 255, 0.7);
+    border: 1px solid rgba(255, 255, 255, 0.4);
+    border-radius: 20px;
+    padding: 25px;
+    margin-bottom: 25px;
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.05);
+    transition: all 0.3s ease;
+}
+
+.project-item:hover {
+    border-color: #63a4cc;
+    transform: translateY(-3px);
+    box-shadow: 0 8px 25px rgba(0,0,0,0.06);
+}
+
+.project-category {
+    font-size: 1rem;
+    font-weight:bold;
+    color: #63a4cc;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+    display: block;
+    margin-bottom: 8px;
+}
+
+.project-title {
+    color: #2c3e50;
+    font-weight: 700;
+    margin-bottom: 15px;
+}
+
+/* Navigasyon Alanı */
+.custom-about-nav {
+    background-color: transparent; /* Sayfa başında şeffaf kalır */
+    padding: 25px 0;
+    z-index: 1100;
+}
+
+/* BEYAZ Üç Çizgi Tasarımı */
+.burger-icon {
+    display: flex;
+    flex-direction: column;
+    gap: 6px;
+    cursor: pointer;
+}
+
+.burger-icon span {
+    display: block;
+    width: 30px;
+    height: 3px;
+    background-color: #ffffff; /* Çizgiler beyaz */
+    border-radius: 10px;
+    transition: 0.3s ease;
+}
+
+/* Açılan Menü Kutusu */
+.custom-about-nav .navbar-collapse {
+    position: absolute;
+    top: 65px;
+    right: 20px;
+    background-color: rgb(255, 255, 255); /* Daha net beyaz arka plan */
+    width: 180px; 
+    border-radius: 15px;
+    box-shadow: 0 10px 30px rgba(0,0,0,0.1);
+    padding: 15px 0;
+}
+
+/* Menü Linkleri ve Ortalama */
+.custom-about-nav .nav-link {
+    color: #63a4cc !important; /* Mevcut mavi tonu[cite: 5] */
+    font-weight: bold;
+    padding: 12px 0 !important; /* Yanlardaki padding'i kaldırıp dikey boşluk verdik */
+    text-align: center; /* Yazıları ortaladık */
+    font-size: 16px;
+    transition: all 0.3s ease;
+}
+
+/* Hover Durumu (Üzerine gelince) */
+.custom-about-nav .nav-link:hover {
+    color: #98c9e9 !important; /* Mevcut mavinin daha açık tonu (Siyah değil) */
+    background-color: #f8fdff; /* Çok hafif bir arka plan rengi */
+}
+/* Meta Bilgi Kutusu */
+.project-meta {
+    font-size: 0.9rem;
+    background: #f9fbfd;
+    padding: 12px 18px;
+    border-radius: 8px;
+    border-left: 5px solid #63a4cc;
+    margin-top: 15px;
+}
+
+.project-item img {
+    height: 220px;
+    object-fit: cover;
+    transition: transform 0.4s ease;
+}
+
+.project-item:hover img {
+    transform: scale(1.03);
+}
+
+@media (max-width: 768px) {
+    .project-item {
+        text-align: center;
+    }
+
+    .project-meta {
+        font-size: 0.85rem;
+    }
+
+    .project-item img{
+        margin-bottom: 20px;
+        max-width:80%;
+    }
+}

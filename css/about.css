@@ -1,0 +1,305 @@
+body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+
+  background:
+    linear-gradient(rgba(116, 171, 204, 0.7), rgba(116, 171, 204, 0.7)),
+    url("../img/water.jpg") no-repeat;
+
+  background-size: cover;
+  background-position: center;
+  background-attachment: fixed;
+}
+
+.about-page {
+  width: 85%;
+  margin: 40px auto;
+  background: rgba(255,255,255,0.9);
+  padding: 25px;
+  border-radius: 20px;
+}
+
+.top-title {
+  text-align: center;
+  background-color: #63a4cc;
+  color: white;
+  padding: 30px;
+  border-radius: 15px;
+  margin-bottom: 35px;
+}
+
+.main-title {
+  font-size: 50px;
+  font-weight: bold;
+  position: relative;
+  display: inline-block;
+  text-shadow: 2px 2px 10px rgba(0,0,0,0.3);
+}
+
+.main-title::after {
+  content: "";
+  width: 60%;
+  height: 4px;
+  background: white;
+  display: block;
+  margin: 10px auto 0;
+  border-radius: 5px;
+}
+
+.about-main {
+  display: flex;
+  align-items: stretch;
+  background-color: white;
+  border-radius: 20px;
+  overflow: hidden;
+  box-shadow: 0 5px 15px rgba(0,0,0,0.1);
+}
+
+/* Navigasyon Alanı */
+.custom-about-nav {
+    background-color: transparent; /* Sayfa başında şeffaf kalır */
+    padding: 25px 0;
+    z-index: 1100;
+}
+
+/* BEYAZ Üç Çizgi Tasarımı */
+.burger-icon {
+    display: flex;
+    flex-direction: column;
+    gap: 6px;
+    cursor: pointer;
+}
+
+.burger-icon span {
+    display: block;
+    width: 30px;
+    height: 3px;
+    background-color: #ffffff; /* Çizgiler beyaz */
+    border-radius: 10px;
+    transition: 0.3s ease;
+}
+
+/* Açılan Menü Kutusu */
+.custom-about-nav .navbar-collapse {
+    position: absolute;
+    top: 65px;
+    right: 20px;
+    background-color: rgba(255, 255, 255, 0.98); /* Daha net beyaz arka plan */
+    width: 180px; 
+    border-radius: 15px;
+    box-shadow: 0 10px 30px rgba(0,0,0,0.1);
+    padding: 15px 0;
+}
+
+/* Menü Linkleri ve Ortalama */
+.custom-about-nav .nav-link {
+    color: #63a4cc !important; /* Mevcut mavi tonu[cite: 5] */
+    font-weight: bold;
+    padding: 12px 0 !important; /* Yanlardaki padding'i kaldırıp dikey boşluk verdik */
+    text-align: center; /* Yazıları ortaladık */
+    font-size: 16px;
+    transition: all 0.3s ease;
+}
+
+/* Hover Durumu (Üzerine gelince) */
+.custom-about-nav .nav-link:hover {
+    color: #98c9e9 !important; /* Mevcut mavinin daha açık tonu (Siyah değil) */
+    background-color: #f8fdff; /* Çok hafif bir arka plan rengi */
+}
+
+.about-photo,
+.about-info {
+  flex: 1;
+}
+
+.about-photo img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.about-info {
+  padding: 40px;
+  color: #023047;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+}
+
+.about-info h2 {
+  color: #63a4cc;
+  font-size: 32px;
+  margin-bottom: 15px;
+}
+
+.about-info p {
+  line-height: 1.7;
+  margin-bottom: 15px;
+}
+
+.fact-box {
+  background-color: #eef8ff;
+  border-left: 6px solid #63a4cc;
+  padding: 25px;
+  margin-top: 35px;
+  border-radius: 15px;
+  color: #023047;
+  box-shadow: 0 5px 15px rgba(0,0,0,0.1);
+}
+
+.fact-box h3 {
+  color: #63a4cc;
+  font-size: 26px;
+  margin-bottom: 10px;
+}
+
+.fact-box p {
+  line-height: 1.7;
+  margin: 0;
+}
+
+.extra-sections {
+  display: flex;
+  gap: 25px;
+  margin-top: 35px;
+}
+
+.extra-box {
+  background-color: white;
+  width: 33.3%;
+  padding: 25px;
+  border-radius: 18px;
+  color: #023047;
+  box-shadow: 0 5px 15px rgba(0,0,0,0.1);
+  border-top: 6px solid #63a4cc;
+}
+
+.extra-box h3 {
+  color: #63a4cc;
+  font-size: 24px;
+  margin-bottom: 15px;
+  text-align: center;
+}
+
+.extra-box p {
+  color: #333;
+  font-size: 15px;
+  line-height: 1.6;
+  text-align: center;
+}
+
+.about-bottom {
+  display: flex;
+  gap: 25px;
+  margin-top: 35px;
+}
+
+.info-card {
+  background-color: white;
+  width: 33.3%;
+  padding: 25px;
+  text-align: center;
+  border-radius: 18px;
+  box-shadow: 0 5px 15px rgba(0,0,0,0.1);
+  transition: 0.3s;
+}
+
+.info-card:hover {
+  transform: translateY(-10px);
+  background-color: #eef8ff;
+}
+
+.info-card img {
+  width: 70px;
+  height: 70px;
+  display: block;
+  margin: 0 auto 15px;
+}
+
+.info-card h3 {
+  color: #63a4cc;
+  font-size: 24px;
+  margin-bottom: 15px;
+}
+
+.info-card p {
+  color: #333;
+  font-size: 15px;
+  line-height: 1.6;
+  margin-bottom: 10px;
+}
+
+.reveal {
+  opacity: 0;
+  transform: translateY(40px);
+  transition: 0.6s;
+}
+
+.reveal.active {
+  opacity: 1;
+  transform: translateY(0);
+}
+
+@media (max-width: 800px) {
+  .about-main {
+    flex-direction: column;
+  }
+
+  .about-photo img {
+    height: 300px;
+  }
+
+  .extra-sections {
+    flex-direction: column;
+  }
+
+  .extra-box {
+    width: 100%;
+  }
+
+  .about-bottom {
+    flex-direction: column;
+  }
+
+  .info-card {
+    width: 100%;
+  }
+}
+.footer {
+  background-color: rgba(255, 255, 255, 0.9);
+  color: #023047;
+  text-align: center;
+  padding: 30px 20px;
+  margin-top: 40px;
+  border-top: 5px solid #63a4cc;
+}
+
+.footer h3 {
+  color: #63a4cc;
+  margin-bottom: 10px;
+  font-size: 24px;
+}
+
+.footer p {
+  margin: 8px 0;
+}
+
+.footer-links {
+  margin: 15px 0;
+}
+
+.footer-links a {
+  color: #023047;
+  text-decoration: none;
+  margin: 0 12px;
+  font-weight: bold;
+}
+
+.footer-links a:hover {
+  color: #63a4cc;
+}
+
+.footer-copy {
+  font-size: 14px;
+  color: #555;
+}

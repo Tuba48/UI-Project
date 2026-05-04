@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Participation Form</title>
+
+    <link rel="stylesheet" href="css/bootstrap.min.css">
+    <link rel="stylesheet" href="css/form.css">
+</head>
+
+<body>
+
+<div class="container">
+    <div class="mt-4">
+        <a href="index.html" class="btn btn-outline-secondary btn-sm">
+            &larr; Back to Home
+        </a>
+    </div>
+    <div class="card form-card mx-auto p-4">
+
+        <h2 class="text-center mb-4 form-title">
+            Become A Member Of The Community
+        </h2>
+
+        <form id="myForm" action="#" method="post">
+          
+            <div class="mb-3">
+                <label for="name" class="form-label">Name:</label>
+                <input id="name" type="text" name="name" class="form-control" placeholder="Enter your name" required>
+            </div>
+
+            <div class="mb-3">
+                <label for="surname" class="form-label">Surname:</label>
+                <input id="surname" type="text" name="surname" class="form-control" placeholder="Enter your surname" required>
+            </div>
+
+            <div class="mb-3">
+                <label class="form-label d-block">Gender:</label>
+
+                <div class="form-check">
+                    <input id="male" class="form-check-input" type="radio" name="gender" value="male">
+                    <label for="male" class="form-check-label">Male</label>
+                </div>
+
+                <div class="form-check">
+                    <input id="female" class="form-check-input" type="radio" name="gender" value="female" checked>
+                    <label for="female" class="form-check-label">Female</label>
+                </div>
+            </div>
+
+            <div class="mb-3">
+                <label for="email" class="form-label">Email:</label>
+                <input id="email" name="email" type="email" class="form-control" placeholder="Enter your email address" required>
+            </div>
+
+            <div class="mb-3">
+                <label for="phone" class="form-label">Telephone number:</label>
+                <input id="phone" name="phone" type="tel" class="form-control" pattern="^05[0-9]{9}$" placeholder="Example: 05xxxxxxxxx" required>
+            </div>
+
+            <div class="mb-3">
+                <label for="role" class="form-label">What role would you like?</label>
+                <select id="role" name="role" class="form-select" required>
+                    <option value="">Select a role</option>
+                    <option value="training">Volunteer training</option>
+                    <option value="fundraising">Fundraising (grants, sponsorships)</option>
+                    <option value="storytelling">Storytelling (social media, content)</option>
+                    <option value="persuasion">Persuasion and relationships</option>
+                    <option value="optimization">Measurement and optimization</option>
+                </select>
+            </div>
+
+            <div class="mb-3">
+                <label for="city" class="form-label">Which city are you joining us from?</label>
+                <textarea id="city" name="city" class="form-control" rows="5" required></textarea>
+            </div>
+
+            <div class="text-center">
+                <button type="reset" class="btn btn-reset">DELETE</button>
+                <button type="submit" class="btn btn-submit">SEND</button>
+            </div>
+
+        </form>
+
+        <div id="successMessage" class="success-message">
+               Your response has been successfully submitted.
+        </div>
+
+
+    </div>
+</div>
+<script src="js/bootstrap.bundle.min.js"></script>
+<script src="js/form.js"></script>
+
+</body>
+</html>
